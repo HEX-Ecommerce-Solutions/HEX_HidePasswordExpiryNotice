@@ -1,0 +1,36 @@
+{
+    "name": "hex-ecommerce/module-hide-password-expiry-notice",
+    "description": "Remove o aviso fixo de expiração de senha do admin do Magento 2 sem alterar a política de expiração.",
+    "type": "magento2-module",
+    "license": [
+        "OSL-3.0",
+        "AFL-3.0"
+    ],
+    "require": {
+        "php": ">=8.1",
+        "magento/framework": ">=103.0.0",
+        "magento/module-backend": ">=102.0.0",
+        "magento/module-user": ">=101.0.0"
+    },
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "HEX\\HidePasswordExpiryNotice\\": ""
+        }
+    },
+    "keywords": [
+        "magento2",
+        "magento",
+        "adminhtml",
+        "password",
+        "user",
+        "notice"
+    ],
+    "homepage": "https://github.com/HEX-Ecommerce-Solutions/HEX_HidePasswordExpiryNotice",
+    "support": {
+        "source": "https://github.com/HEX-Ecommerce-Solutions/HEX_HidePasswordExpiryNotice",
+        "issues": "https://github.com/HEX-Ecommerce-Solutions/HEX_HidePasswordExpiryNotice/issues"
+    }
+}
